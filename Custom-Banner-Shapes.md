@@ -18,8 +18,8 @@ The file `example_banner_shape.json` defines the model for your banner shape. It
 [
   {
     "uv": [int, int],
-    "offset": [int, int, int],
-    "size": [int, int, int]
+    "offset": [float, float, float],
+    "size": [float, float, float]
   },
   ...
 ]
