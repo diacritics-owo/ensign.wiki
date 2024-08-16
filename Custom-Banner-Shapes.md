@@ -37,3 +37,5 @@ Look in https://github.com/diacritics-owo/ensign/tree/main/src/main/resources/as
   ]
 }
 ```
+
+Don't forget to provide translation strings (e.g. `banner.shape.example_resource_pack.example_banner_shape`), since the banner type is shown in the item tooltip.
