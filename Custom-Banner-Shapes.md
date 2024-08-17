@@ -26,7 +26,7 @@ The file `example_banner_shape.json` defines the model for your banner shape. It
 ]
 ```
 
-Look in https://github.com/diacritics-owo/ensign/tree/main/src/main/resources/assets/ensign/banner_shapes for examples.
+It's recommended to use the [banner model creator](https://diacritics-owo.github.io/ensign/). Look in https://github.com/diacritics-owo/ensign/tree/main/src/main/resources/assets/ensign/banner_shapes for examples.
 
 `banner_shapes.json` is not strictly necessary to have, as you can get your custom banner shape with the `/data` command, but you will not be able to set it with shears without adding it to the list.
 
