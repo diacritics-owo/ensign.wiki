@@ -1,3 +1,5 @@
+This guide is only guaranteed to work for the latest version of Ensign.
+
 Banner shapes are data-driven and can be added via resource packs. Example structure:
 
 ```
