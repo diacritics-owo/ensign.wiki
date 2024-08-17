@@ -1,6 +1,6 @@
 This guide is only guaranteed to work for the latest version of Ensign.
 
-Banner shapes are data-driven and can be added via resource packs. Example structure:
+Banner shapes are data-driven and can be added via resource packs that must be present on both the client and server. Example structure:
 
 ```
 |- pack.mcmeta
